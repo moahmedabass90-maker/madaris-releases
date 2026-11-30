@@ -1,11 +1,11 @@
 {
   "app": "madaris",
-  "version": "0.7.5",
-  "url": "https://github.com/moahmedabass90-maker/madaris-releases/releases/download/v0.7.5/MadarisSetup-0.7.5.exe",
-  "sha256": "07ea40294ef9f4f2576b5abf227a9e36360d9ba1c17f1ac1f4fa6bdc93a96ebe",
-  "size": 43663035,
-  "published": "2026-11-22",
-  "notes": "- **نسخة ويندوز:** يظهر رمز Baprotec على أيقونة «مدارس» في اختصار سطح المكتب وقائمة ابدأ وملف التثبيت وبجانب الساعة.",
-  "signature": "Zun6SspDFeGZSz6m11a0SJQxxl5dlYk1oelJ4V3h-lXqC0Lon1c9ijwVl8Tj4WqKdFYbkintoqNn9v1-1CkjBg",
+  "version": "0.8.2",
+  "url": "https://github.com/moahmedabass90-maker/madaris-releases/releases/download/v0.8.2/MadarisSetup-0.8.2.exe",
+  "sha256": "17dd6c8caeea287632e11e6fdb4705dea0c0ea7b36599c81b48df7368d70742b",
+  "size": 46779670,
+  "published": "2026-11-30",
+  "notes": "- **أيقونة مدارس:** استعادة رمز المدرسة الأصلي بألوان فحمية ونحاسية وعاجية في ويندوز وأيقونة الجوال.",
+  "signature": "JHPaLxa2boe1BgEh5xYCbAWLZh0opb9fLxIqI2F8-wQzUXUgPZMWM8t-OI53ESU4vCWRs8QSzxuUefEIMVQsCw",
   "key": "E089-A3BC-EF2E-40DD"
 }
